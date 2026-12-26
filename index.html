@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QR CODE GENERATOR</title>
+    <title>TZ's QRCODE GENERATOR</title>
     <link rel="icon" href="resources/FlatPixel.ico">
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="qrcodegenerator.js"></script>
@@ -16,32 +16,44 @@
 </head>
 <body>
 
-<div id="app">
+<main id="app">
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-mark" aria-hidden="true">▦</span>
+            <span>qrcode</span><span class="brand-light">generator</span>
+        </div>
+        <span class="live-badge"><span class="status-dot"></span>TechnoZombie</span>
+    </header>
+
+    <section class="intro">
+        <p class="eyebrow">CREATE A CUSTOM QR CODE FOR A LINK OR ANY TEXT</p>
+    </section>
 
     <div id="inputGroup">
+        <div class="card-topline">
+            <div>
+                <h2>Customize your code</h2>
+                <p>Choose your size, colors, and format.</p>
+            </div>
+            <span class="card-icon" aria-hidden="true">▦</span>
+        </div>
 
         <input type="text" id="inputUrl" placeholder="URL or text">
-        <br>
         <div id="sliderStyling">
             <label id="labelSize" for="sizeSelection">QRCode Size</label>
             <input type="range" id="sizeSelection" min="100" max="500" value="250" class="slider">
         </div>
 
-
         <select id="bgColorSelect">
             <!-- Options will be dynamically generated here -->
         </select>
-        <br>
         <select id="codeColorSelect">
             <!-- Options will be dynamically generated here -->
         </select>
-        <br>
         <select id="formatSelect">
             <!-- Options will be dynamically generated here -->
         </select>
     </div>
-
-    <br>
 
     <div id="buttonsGroup">
         <button type="button" id="buttonGenerate">Generate</button>
@@ -57,9 +69,8 @@
     </span>
         </div>
     </div>
-</div>
-<div class="generatedQRcode">
-</div>
+</main>
+<div class="generatedQRcode"></div>
 
 
 </body>

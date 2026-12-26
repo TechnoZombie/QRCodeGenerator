@@ -8,6 +8,7 @@ It allows users to input a URL or text, select the size, background color, code 
 - Generate QR codes based on user input
 - Customizable QR code size, background color, code color, and image format
 - Download the generated QR code as an image
+- Responsive dark interface with warm orange accents
 
 **LINK:** [https://technozombie.github.io/QRCodeGenerator](https://technozombie.github.io/QRCodeGenerator)
 
